@@ -1,0 +1,11 @@
+{
+    "Apple___Black_rot": {
+        "description": "Black rot is a fungal disease affecting apple trees.",
+        "remedy": "Remove infected leaves and apply fungicide."
+    },
+
+    "Tomato___Late_blight": {
+        "description": "Late blight causes dark lesions on leaves and fruits.",
+        "remedy": "Use copper-based fungicide and avoid excess moisture."
+    }
+}
